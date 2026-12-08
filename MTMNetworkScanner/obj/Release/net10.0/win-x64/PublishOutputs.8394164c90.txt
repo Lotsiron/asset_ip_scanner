@@ -1,0 +1,5 @@
+C:\MTMNetworkScanner\appsettings.Development.json
+C:\MTMNetworkScanner\appsettings.json
+C:\MTMNetworkScanner\MTMNetworkScanner.pdb
+C:\MTMNetworkScanner\sysobject.ids
+C:\MTMNetworkScanner\MTMNetworkScanner.exe
